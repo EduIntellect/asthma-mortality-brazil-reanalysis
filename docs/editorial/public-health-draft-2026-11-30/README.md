@@ -1,6 +1,6 @@
 # Borrador para Public Health (Elsevier) · 30-11-2026
 
-**Estado: BORRADOR NO VALIDADO. No enviar.** Pendiente de validación por Federico y del visto bueno final de Amaury de Souza como coautor.
+**Estado: BORRADOR NO VALIDADO. No enviar.** Recorte (v1) aprobado por Federico el 30-11-2026 con cuatro condiciones, aplicadas en `v2_formato_public_health/`. Pendiente de validación por Federico y del visto bueno final de Amaury de Souza como coautor.
 
 ## Qué hay aquí
 
@@ -9,6 +9,7 @@
 | `Manuscrito_asma_Brasil_PublicHealth_recortado.docx` | Manuscrito recortado a la extensión de Public Health (cuerpo de Introduction a Conclusions: 2.947 palabras con títulos y fórmulas; 2.865 solo texto) |
 | `Suplemento_asma_Brasil_PublicHealth.docx` | Suplemento con la sección «Supplementary methods» ordenada en M1–M9; M4–M7 recogen, sin reescribirlo, el detalle técnico que sale del cuerpo |
 | `Comparacion_versiones_asma_2026-11-30.docx` | Comparación con la versión base: extensión, afirmaciones y su evidencia, CCC/PIER/SKIP, decisiones a validar y cambios párrafo a párrafo |
+| `v2_formato_public_health/` | **Versión vigente (v2):** manuscrito anonimizado, suplemento anonimizado, página de título, carta de presentación y registro de cambios (`CAMBIOS_v2.md`) |
 | `base_paquete_coautores_2026-11-27/` | Versión base: manuscrito y suplemento del paquete enviado a Amaury el 27-11-2026 |
 
 ## Qué se ha hecho y qué no
