@@ -1,0 +1,133 @@
+{
+  "scenario": "corrected",
+  "input_sha256": {
+    "revision/results/corrected/ibge2018/rates_by_year.csv": "bcbc39d588161fce2eb7eb102eba434e280f0aa9afea1c6c8aa2eeee6706547f",
+    "revision/results/corrected/ibge2018/annual_aggregates.csv": "ca30199db0fe6edc7cf9b0a776f05b94b5ecb1ca78a3f596708c8ae92aa387f9",
+    "revision/results/corrected/ibge2018/population_by_age.csv": "291a743668be2970df4506ad15abd9e815a4d3712ebac1d4a04b4958773ed51f",
+    "revision/results/corrected/ibge2024/rates_by_year.csv": "405e19f1cf85c13dde9e0b12b8d32dae2c1d7f6639ac19eeeee9e029a0033e55",
+    "revision/results/corrected/ibge2024/annual_aggregates.csv": "ca30199db0fe6edc7cf9b0a776f05b94b5ecb1ca78a3f596708c8ae92aa387f9",
+    "revision/results/corrected/ibge2024/population_by_age.csv": "5c034e4cb6050684f41b0e491c6890ff119e676d976f50040c5cef8b57996df7"
+  },
+  "table_s2": {
+    "status": "pass",
+    "reference_pdf": "revision/deliverables/Supplement.pdf",
+    "reference_pdf_sha256": "b2c94c308307712d7e935ecbc8c1b0839cbda2a134bc38333555505adcc9e1c6",
+    "reference_commit": "bf1331f7fe23a5cf7c4bfe1c20fbc1a5f2efd765",
+    "source_selection_verified_in": "revision/scripts/build_editorial.py",
+    "projected_s2_rows_sha256": "40563bbb16fb705dc42bae799aaea059c2bc13f1accc71a958f52b82e8b565b9",
+    "ibge2018_pdf_rows_matched_at_displayed_precision": 56,
+    "rate_decimals_in_pdf": 6,
+    "unrounded_exact_cell_comparisons_to_source_by_revision": {
+      "2018": 168,
+      "2024": 168
+    },
+    "ibge2024_comparison": "Same series in the versioned sensitivity CSV; not part of PDF Table S2."
+  },
+  "older_bands": {
+    "partition_of_ge60_deaths_and_population": "pass in all 8 years for both IBGE revisions",
+    "rate_formula": "100000 * sum(deaths) / sum(population)",
+    "new_rate_decimal_precision_significant_digits": 50
+  },
+  "amaury_comparison_ibge2018": [
+    {
+      "age_group": "≥60",
+      "year": 2014,
+      "reference": "5.853",
+      "table_rate": "5.85337575621304",
+      "table_rate_3dp": "5.853",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "4696952663/12500000000000",
+      "difference_decimal": "0.00037575621304"
+    },
+    {
+      "age_group": "≥60",
+      "year": 2021,
+      "reference": "5.203",
+      "table_rate": "5.20264211232377",
+      "table_rate_3dp": "5.203",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "-35788767623/100000000000000",
+      "difference_decimal": "-0.00035788767623"
+    },
+    {
+      "age_group": "60–64",
+      "year": 2014,
+      "reference": "1.935",
+      "table_rate": "1.9351626373442455585402388304504640206194194093674",
+      "table_rate_3dp": "1.935",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "3887/23899800",
+      "difference_decimal": "0.00016263734424555854023883045046402061941940936744241"
+    },
+    {
+      "age_group": "60–64",
+      "year": 2021,
+      "reference": "1.902",
+      "table_rate": "1.9023642562298552290462072905008439156652976192015",
+      "table_rate_3dp": "1.902",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "70463/193443500",
+      "difference_decimal": "0.00036425622985522904620729050084391566529761920147226"
+    },
+    {
+      "age_group": "65–74",
+      "year": 2014,
+      "reference": "3.932",
+      "table_rate": "3.9318672437540588025253192741232811462163381389822",
+      "table_rate_3dp": "3.932",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "-331733/2498812750",
+      "difference_decimal": "-0.00013275624594119747468072587671885378366186101779735"
+    },
+    {
+      "age_group": "65–74",
+      "year": 2021,
+      "reference": "3.339",
+      "table_rate": "3.3392042020605980386584871490387086882776746535708",
+      "table_rate_3dp": "3.339",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "1354537/6633317000",
+      "difference_decimal": "0.00020420206059803865848714903870868827767465357075502"
+    },
+    {
+      "age_group": "75–84",
+      "year": 2014,
+      "reference": "9.642",
+      "table_rate": "9.6422697452598315325558647723871598540926010012402",
+      "table_rate_3dp": "9.642",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "329409/1221185500",
+      "difference_decimal": "0.00026974525983153255586477238715985409260100124018833"
+    },
+    {
+      "age_group": "75–84",
+      "year": 2021,
+      "reference": "8.042",
+      "table_rate": "8.0421938525791878638791136022610788860403438263053",
+      "table_rate_3dp": "8.042",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "602611/3108604500",
+      "difference_decimal": "0.00019385257918786387911360226107888604034382630534055"
+    },
+    {
+      "age_group": "≥85",
+      "year": 2014,
+      "reference": "25.080",
+      "table_rate": "25.079895140958415652864155374966377265576652624015",
+      "table_rate_3dp": "25.080",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "-4181/39872575",
+      "difference_decimal": "-0.00010485904158434713584462503362273442334737598462101"
+    },
+    {
+      "age_group": "≥85",
+      "year": 2021,
+      "reference": "23.135",
+      "table_rate": "23.134765297116157218897653730055463645073145872744",
+      "table_rate_3dp": "23.135",
+      "matches_at_3dp": true,
+      "difference_table_minus_reference_exact": "-102059/434843400",
+      "difference_decimal": "-0.00023470288384278110234626994453635492685412725592708"
+    }
+  ]
+}
