@@ -42,12 +42,12 @@ read2024<-function(path){d<-suppressMessages(readxl::read_excel(path,sheet=1,ski
 complete_grid<-function(agg,pop,years,lo,hi){g<-pop[pop$year%in%years&pop$age>=lo&pop$age<=hi,c('year','age','population')];names(agg)[1]<-'age';m<-merge(g,agg,by=c('year','age'),all.x=TRUE);m$n_deaths[is.na(m$n_deaths)]<-0;stopifnot(nrow(m)==length(years)*(hi-lo+1),!anyDuplicated(m[c('year','age')]),all(m$population>0));m}
 who_weights<-c('5-9'=8.69,'10-14'=8.60,'15-19'=8.47,'20-24'=8.22,'25-29'=7.93,'30-34'=7.61,'35-39'=7.15,'40-44'=6.59,'45-49'=6.04,'50-54'=5.37,'55-59'=4.55,'60-64'=3.72,'65-69'=2.96,'70-74'=2.21,'75-79'=1.52,'80-84'=.91,'85-89'=.44,'90+'=.195)
 band5<-function(a)ifelse(a>=90,'90+',paste0(a%/%5*5,'-',a%/%5*5+4))
-make_rates<-function(agg,pop,years,popw=pop){series<-list();weights<-list();count_data<-list()
+make_rates<-function(agg,pop,years){series<-list();weights<-list();count_data<-list()
  for(n in names(domains)){r<-domains[[n]];m<-complete_grid(agg,pop,years,r[1],r[2]);m$rate<-m$n_deaths/m$population*1e5
   raw<-aggregate(cbind(n_deaths,population)~year,m,sum);raw$rate<-raw$n_deaths/raw$population*1e5;raw$series<-paste0('crude_',n);series[[raw$series[1]]]<-raw;count_data[[raw$series[1]]]<-raw
-  w<-popw[popw$year==2014&popw$age>=r[1]&popw$age<=r[2],c('age','population')];w$weight<-w$population/sum(w$population);w$population<-NULL;stopifnot(abs(sum(w$weight)-1)<1e-14)
+  w<-pop[pop$year==2014&pop$age>=r[1]&pop$age<=r[2],c('age','population')];w$weight<-w$population/sum(w$population);w$population<-NULL;stopifnot(abs(sum(w$weight)-1)<1e-14)
   b<-merge(m,w,by='age');std<-aggregate(rate*weight~year,b,sum);names(std)[2]<-'rate';std$n_deaths<-raw$n_deaths[match(std$year,raw$year)];std$population<-raw$population[match(std$year,raw$year)];std$series<-paste0('brazil2014_',n);series[[std$series[1]]]<-std
-  if(2014%in%years&&identical(popw,pop))stopifnot(abs(std$rate[std$year==2014]-raw$rate[raw$year==2014])<1e-12)
+  if(2014%in%years)stopifnot(abs(std$rate[std$year==2014]-raw$rate[raw$year==2014])<1e-12)
   weights[[paste0('brazil2014_',n)]]<-data.frame(standard='Brazil2014',domain=n,age_band=as.character(w$age),weight=w$weight)
   m$band<-band5(m$age);bm<-aggregate(cbind(n_deaths,population)~year+band,m,sum);bm$rate<-bm$n_deaths/bm$population*1e5
   covered<-table(band5(r[1]:r[2]));fraction<-pmin(as.numeric(covered)/ifelse(names(covered)=='90+',1,5),1);ww<-who_weights[names(covered)]*fraction;ww<-ww/sum(ww);stopifnot(!anyNA(ww),abs(sum(ww)-1)<1e-14)

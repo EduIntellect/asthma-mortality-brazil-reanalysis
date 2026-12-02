@@ -161,7 +161,7 @@ def generate():
         "",
         "Corrected scenario. IBGE 2018 is the primary denominator; IBGE 2024 is shown separately.",
         "Crude and age-standardised rates (ASR) are per 100,000. ASR uses the Brazil 2014",
-        "standard within the stated age domain; the standard is the 2014 population of the IBGE 2018 revision, fixed under both revisions. A blank ASR means not reported.",
+        "standard within the stated age domain and denominator revision. A blank ASR means not reported.",
         "Age ≥85 includes the top-coded 90+ bin. The groups ≥7 and 5–34 overlap.",
         "",
         "| " + " | ".join(headings) + " |",

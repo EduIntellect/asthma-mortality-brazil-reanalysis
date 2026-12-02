@@ -197,24 +197,24 @@ Rows marked as warnings reached the theta iteration limit; convergence of mean-m
 | WHO ASR ≥60 | 5.55943 | 4.81550 | -0.74393 | -13.38 | -0.08637 (-0.17725, 0.00451) | 0.059 |
 | WHO ASR ≥7 | 1.09451 | 1.04795 | -0.04656 | -4.25 | -0.00015 (-0.02077, 0.02047) | 0.986 |
 
-Brazil ASR rows use the 2014 single-year population of the IBGE 2018 revision as the standard under both denominator revisions (fixed weights); WHO weights are external. Under IBGE 2024 the 2014 Brazil ASR therefore differs from the crude rate.
+
 
 ## Table S5. Standards and domains, IBGE 2024
 
 | Series | 2014 | 2021 | Δ rate | Δ % | Slope (95% CI) | p |
 | --- | --- | --- | --- | --- | --- | --- |
-| Brazil ASR 35–59 | 0.72022 | 0.83087 | +0.11064 | +15.36 | 0.02198 (-0.00902, 0.05298) | 0.133 |
-| Brazil ASR 5–34 | 0.18278 | 0.21997 | +0.03719 | +20.35 | 0.00824 (0.00238, 0.01410) | 0.014 |
-| Brazil ASR 7–34 | 0.18254 | 0.22528 | +0.04273 | +23.41 | 0.00951 (0.00319, 0.01584) | 0.010 |
-| Brazil ASR ≥60 | 5.92429 | 5.34911 | -0.57518 | -9.71 | -0.06308 (-0.16157, 0.03542) | 0.168 |
-| Brazil ASR ≥7 | 1.13328 | 1.11734 | -0.01594 | -1.41 | 0.00418 (-0.01748, 0.02583) | 0.654 |
+| Brazil ASR 35–59 | 0.72112 | 0.83140 | +0.11028 | +15.29 | 0.02192 (-0.00907, 0.05291) | 0.134 |
+| Brazil ASR 5–34 | 0.18281 | 0.21972 | +0.03691 | +20.19 | 0.00819 (0.00232, 0.01406) | 0.014 |
+| Brazil ASR 7–34 | 0.18258 | 0.22505 | +0.04247 | +23.26 | 0.00947 (0.00313, 0.01581) | 0.011 |
+| Brazil ASR ≥60 | 5.88365 | 5.30051 | -0.58314 | -9.91 | -0.06471 (-0.16221, 0.03278) | 0.155 |
+| Brazil ASR ≥7 | 1.12844 | 1.11123 | -0.01722 | -1.53 | 0.00393 (-0.01762, 0.02547) | 0.671 |
 | WHO ASR 35–59 | 0.72095 | 0.83282 | +0.11187 | +15.52 | 0.02223 (-0.00879, 0.05326) | 0.130 |
 | WHO ASR 5–34 | 0.17884 | 0.21201 | +0.03317 | +18.55 | 0.00744 (0.00193, 0.01294) | 0.016 |
 | WHO ASR 7–34 | 0.17835 | 0.21778 | +0.03943 | +22.11 | 0.00889 (0.00290, 0.01487) | 0.011 |
 | WHO ASR ≥60 | 5.60811 | 5.01048 | -0.59763 | -10.66 | -0.06712 (-0.15761, 0.02337) | 0.119 |
 | WHO ASR ≥7 | 1.10228 | 1.07940 | -0.02288 | -2.08 | 0.00305 (-0.01761, 0.02370) | 0.731 |
 
-Brazil ASR rows use the 2014 single-year population of the IBGE 2018 revision as the standard under both denominator revisions (fixed weights); WHO weights are external. Under IBGE 2024 the 2014 Brazil ASR therefore differs from the crude rate.
+
 
 ## Table S6. Kitagawa, IBGE 2018
 
@@ -310,13 +310,13 @@ Without 2020 uses 2014–2019 and 2021 as calendar years (seven observations, 5 
 
 | Scenario | Series | Years | Δ % | Slope (95% CI) | p |
 | --- | --- | --- | --- | --- | --- |
-| Principal | Brazil ASR 5–34 | 8 | +20.35 | 0.00824 (0.00238, 0.01410) | 0.014 |
+| Principal | Brazil ASR 5–34 | 8 | +20.19 | 0.00819 (0.00232, 0.01406) | 0.014 |
 | Principal | Crude 5–34 | 8 | +21.07 | 0.00841 (0.00249, 0.01433) | 0.013 |
 | Principal | WHO ASR 5–34 | 8 | +18.55 | 0.00744 (0.00193, 0.01294) | 0.016 |
-| Without 2020 | Brazil ASR 5–34 | 7 | +20.35 | 0.00646 (0.00096, 0.01195) | 0.029 |
+| Without 2020 | Brazil ASR 5–34 | 7 | +20.19 | 0.00643 (0.00087, 0.01199) | 0.031 |
 | Without 2020 | Crude 5–34 | 7 | +21.07 | 0.00662 (0.00105, 0.01220) | 0.028 |
 | Without 2020 | WHO ASR 5–34 | 7 | +18.55 | 0.00596 (0.00036, 0.01155) | 0.041 |
-| 2014–2019 | Brazil ASR 5–34 | 6 | +24.12 | 0.00739 (-0.00179, 0.01658) | 0.089 |
+| 2014–2019 | Brazil ASR 5–34 | 6 | +24.27 | 0.00740 (-0.00188, 0.01669) | 0.091 |
 | 2014–2019 | Crude 5–34 | 6 | +24.69 | 0.00754 (-0.00180, 0.01687) | 0.088 |
 | 2014–2019 | WHO ASR 5–34 | 6 | +24.37 | 0.00720 (-0.00201, 0.01642) | 0.096 |
 
@@ -342,13 +342,13 @@ Without 2020 uses 2014–2019 and 2021 as calendar years (seven observations, 5 
 
 | Scenario | Series | Years | Δ % | Slope (95% CI) | p |
 | --- | --- | --- | --- | --- | --- |
-| Principal | Brazil ASR 7–34 | 8 | +23.41 | 0.00951 (0.00319, 0.01584) | 0.010 |
+| Principal | Brazil ASR 7–34 | 8 | +23.26 | 0.00947 (0.00313, 0.01581) | 0.011 |
 | Principal | Crude 7–34 | 8 | +24.37 | 0.00977 (0.00334, 0.01620) | 0.010 |
 | Principal | WHO ASR 7–34 | 8 | +22.11 | 0.00889 (0.00290, 0.01487) | 0.011 |
-| Without 2020 | Brazil ASR 7–34 | 7 | +23.41 | 0.00734 (0.00212, 0.01257) | 0.015 |
+| Without 2020 | Brazil ASR 7–34 | 7 | +23.26 | 0.00732 (0.00202, 0.01262) | 0.016 |
 | Without 2020 | Crude 7–34 | 7 | +24.37 | 0.00757 (0.00225, 0.01288) | 0.015 |
 | Without 2020 | WHO ASR 7–34 | 7 | +22.11 | 0.00696 (0.00164, 0.01227) | 0.020 |
-| 2014–2019 | Brazil ASR 7–34 | 6 | +26.15 | 0.00835 (-0.00033, 0.01703) | 0.056 |
+| 2014–2019 | Brazil ASR 7–34 | 6 | +26.32 | 0.00837 (-0.00043, 0.01716) | 0.057 |
 | 2014–2019 | Crude 7–34 | 6 | +26.85 | 0.00853 (-0.00033, 0.01739) | 0.056 |
 | 2014–2019 | WHO ASR 7–34 | 6 | +26.85 | 0.00831 (-0.00035, 0.01697) | 0.056 |
 
@@ -410,11 +410,11 @@ Each scenario changes only the indicated condition from corrected selection. Cal
 
 | Scenario | Deaths | 2014 | 2021 | Δ % | Slope (95% CI) | p |
 | --- | --- | --- | --- | --- | --- | --- |
-| Principal | 18544 | 1.13328 | 1.11734 | -1.41 | 0.00418 (-0.01748, 0.02583) | 0.654 |
-| Days/365.25 | 18544 | 1.13328 | 1.11735 | -1.41 | 0.00418 (-0.01748, 0.02583) | 0.654 |
-| Original COVID | 18545 | 1.13328 | 1.11792 | -1.36 | 0.00422 (-0.01739, 0.02584) | 0.649 |
-| Retain COVID | 18601 | 1.13328 | 1.13199 | -0.11 | 0.00615 (-0.01575, 0.02805) | 0.518 |
-| Historical key | 18543 | 1.13328 | 1.11734 | -1.41 | 0.00417 (-0.01751, 0.02585) | 0.654 |
+| Principal | 18544 | 1.12844 | 1.11123 | -1.53 | 0.00393 (-0.01762, 0.02547) | 0.671 |
+| Days/365.25 | 18544 | 1.12844 | 1.11123 | -1.53 | 0.00393 (-0.01762, 0.02547) | 0.671 |
+| Original COVID | 18545 | 1.12844 | 1.11178 | -1.48 | 0.00397 (-0.01753, 0.02547) | 0.667 |
+| Retain COVID | 18601 | 1.12844 | 1.12583 | -0.23 | 0.00590 (-0.01590, 0.02769) | 0.532 |
+| Historical key | 18543 | 1.12844 | 1.11123 | -1.53 | 0.00392 (-0.01765, 0.02549) | 0.672 |
 
 Each scenario changes only the indicated condition from corrected selection. Calendar-boundary changes are recorded individually in record_selection_and_age_transitions.csv; COVID overlaps in covid_overlap_patterns.csv.
 
@@ -422,11 +422,11 @@ Each scenario changes only the indicated condition from corrected selection. Cal
 
 | Scenario | Deaths | 2014 | 2021 | Δ % | Slope (95% CI) | p |
 | --- | --- | --- | --- | --- | --- | --- |
-| Principal | 1590 | 0.18278 | 0.21997 | +20.35 | 0.00824 (0.00238, 0.01410) | 0.014 |
-| Days/365.25 | 1590 | 0.18278 | 0.21997 | +20.35 | 0.00824 (0.00238, 0.01410) | 0.014 |
-| Original COVID | 1591 | 0.18278 | 0.22101 | +20.92 | 0.00832 (0.00252, 0.01413) | 0.013 |
-| Retain COVID | 1596 | 0.18278 | 0.22525 | +23.24 | 0.00874 (0.00305, 0.01443) | 0.009 |
-| Historical key | 1590 | 0.18278 | 0.21997 | +20.35 | 0.00824 (0.00238, 0.01410) | 0.014 |
+| Principal | 1590 | 0.18281 | 0.21972 | +20.19 | 0.00819 (0.00232, 0.01406) | 0.014 |
+| Days/365.25 | 1590 | 0.18281 | 0.21972 | +20.19 | 0.00819 (0.00232, 0.01406) | 0.014 |
+| Original COVID | 1591 | 0.18281 | 0.22073 | +20.74 | 0.00827 (0.00246, 0.01409) | 0.013 |
+| Retain COVID | 1596 | 0.18281 | 0.22498 | +23.06 | 0.00869 (0.00299, 0.01439) | 0.010 |
+| Historical key | 1590 | 0.18281 | 0.21972 | +20.19 | 0.00819 (0.00232, 0.01406) | 0.014 |
 
 Each scenario changes only the indicated condition from corrected selection. Calendar-boundary changes are recorded individually in record_selection_and_age_transitions.csv; COVID overlaps in covid_overlap_patterns.csv.
 
@@ -434,28 +434,39 @@ Each scenario changes only the indicated condition from corrected selection. Cal
 
 | Scenario | Deaths | 2014 | 2021 | Δ % | Slope (95% CI) | p |
 | --- | --- | --- | --- | --- | --- | --- |
-| Principal | 1519 | 0.18254 | 0.22528 | +23.41 | 0.00951 (0.00319, 0.01584) | 0.010 |
-| Days/365.25 | 1519 | 0.18254 | 0.22528 | +23.41 | 0.00951 (0.00319, 0.01584) | 0.010 |
-| Original COVID | 1520 | 0.18254 | 0.22638 | +24.01 | 0.00960 (0.00334, 0.01586) | 0.009 |
-| Retain COVID | 1525 | 0.18254 | 0.23089 | +26.48 | 0.01005 (0.00392, 0.01617) | 0.007 |
-| Historical key | 1519 | 0.18254 | 0.22528 | +23.41 | 0.00951 (0.00319, 0.01584) | 0.010 |
+| Principal | 1519 | 0.18258 | 0.22505 | +23.26 | 0.00947 (0.00313, 0.01581) | 0.011 |
+| Days/365.25 | 1519 | 0.18258 | 0.22505 | +23.26 | 0.00947 (0.00313, 0.01581) | 0.011 |
+| Original COVID | 1520 | 0.18258 | 0.22612 | +23.85 | 0.00956 (0.00329, 0.01583) | 0.010 |
+| Retain COVID | 1525 | 0.18258 | 0.23063 | +26.32 | 0.01000 (0.00387, 0.01614) | 0.007 |
+| Historical key | 1519 | 0.18258 | 0.22505 | +23.26 | 0.00947 (0.00313, 0.01581) | 0.011 |
 
 Each scenario changes only the indicated condition from corrected selection. Calendar-boundary changes are recorded individually in record_selection_and_age_transitions.csv; COVID overlaps in covid_overlap_patterns.csv.
 
-## Table S9. Leave-one-year-out slopes, Brazil 2014 ASR, IBGE 2018
+## Table S9. National trend sensitivity to population revision and model
 
-| Year excluded | Slope ≥7 (95% CI) | Slope 5–34 (95% CI) |
+| Trend specification | Unit | IBGE 2018, estimate (95% CI) | IBGE 2024, estimate (95% CI) |
+| --- | --- | --- | --- |
+| Direct ASR, single-year ages | deaths per 100,000 per year | +0.0002 (-0.0214 to +0.0217) | +0.0042 (-0.0175 to +0.0258) |
+| Log of direct ASR, nine age bands | % per year | +0.12 (-1.75 to +2.03) | +0.40 (-1.43 to +2.25) |
+| Age-adjusted negative binomial, nine age bands | % per year | +0.93 (-0.20 to +2.06) | +1.14 (+0.03 to +2.26) |
+
+All estimates cover ages ≥7 in 2014–2021 under corrected selection. The two direct standardised-rate comparisons use the Brazil 2014 population of the IBGE 2018 revision as one fixed standard for both denominator series; for the second row the age-specific weights are summed within the nine count-model bands. Direct standardised rates are fitted by OLS with t intervals (6 residual df); the log-linear slope and interval are converted with 100·expm1. The negative binomial row repeats Table S4. Tables S5 to S8 keep, for each revision, its own Brazil 2014 standard.
+
+## Table S10. Influence of individual years on age-standardised trends
+
+| Analysis | Ages ≥7, slope (95% CI) | Ages 5–34, slope (95% CI) |
 | --- | --- | --- |
-| 2014 | -0.00267 (-0.03251, 0.02717) | 0.00846 (0.00065, 0.01627) |
-| 2015 | 0.00030 (-0.02691, 0.02751) | 0.00804 (0.00099, 0.01509) |
-| 2016 | -0.00031 (-0.02580, 0.02519) | 0.00729 (0.00060, 0.01398) |
-| 2017 | 0.00105 (-0.02045, 0.02256) | 0.00719 (0.00236, 0.01202) |
-| 2018 | 0.00089 (-0.02179, 0.02357) | 0.00754 (0.00096, 0.01411) |
-| 2019 | 0.00029 (-0.02529, 0.02587) | 0.00709 (0.00061, 0.01356) |
-| 2020 | -0.00691 (-0.02568, 0.01185) | 0.00581 (0.00040, 0.01122) |
-| 2021 | 0.00965 (-0.01411, 0.03341) | 0.00940 (0.00230, 0.01650) |
+| All eight years | +0.0002 (-0.0214 to +0.0217) | +0.0075 (+0.0018 to +0.0132) |
+| Omit 2014 | -0.0027 (-0.0325 to +0.0272) | +0.0085 (+0.0006 to +0.0163) |
+| Omit 2015 | +0.0003 (-0.0269 to +0.0275) | +0.0080 (+0.0010 to +0.0151) |
+| Omit 2016 | -0.0003 (-0.0258 to +0.0252) | +0.0073 (+0.0006 to +0.0140) |
+| Omit 2017 | +0.0011 (-0.0205 to +0.0226) | +0.0072 (+0.0024 to +0.0120) |
+| Omit 2018 | +0.0009 (-0.0218 to +0.0236) | +0.0075 (+0.0010 to +0.0141) |
+| Omit 2019 | +0.0003 (-0.0253 to +0.0259) | +0.0071 (+0.0006 to +0.0136) |
+| Omit 2020 | -0.0069 (-0.0257 to +0.0118) | +0.0058 (+0.0004 to +0.0112) |
+| Omit 2021 | +0.0097 (-0.0141 to +0.0334) | +0.0094 (+0.0023 to +0.0165) |
 
-Each row omits one calendar year and fits the remaining seven annual observations (5 residual df) with the corrected selection, IBGE 2018 denominators and fixed Brazil 2014 weights normalised within each domain. Slopes are per 100,000 per year with t-based 95% intervals. The 2014–2021 period was kept; persistence after 2021 was not evaluated.
+Slopes are deaths per 100,000 population per year. We used corrected selection, IBGE 2018 denominators and Brazil 2014 weights normalised within each group. Regressions use actual calendar years, with seven observations (5 residual df) after omitting one year. The 2014–2021 period was kept; persistence after 2021 was not evaluated. Table S7 reports the separate 2014–2019 restriction for ages 5–34 and 7–34.
 
 ## Supplementary Figure S1
 

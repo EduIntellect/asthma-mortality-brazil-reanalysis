@@ -10,7 +10,7 @@ Correspondence. Francisco Federico García Crespi, fedeg@umh.es. Author details 
 
 Objective. To assess whether rising crude asthma mortality in Brazil during 2014–2021 persists after standardisation at ages ≥7, and examine mortality within ages 5–34.
 
-Methods. This ecological study reproduced the analysis and revised selection using calendar age, COVID exclusions including U071, and retention of two 2018 records without confirmed shared identity. The primary analysis used Brazilian Institute of Geography and Statistics (IBGE) 2018 denominators and Brazil 2014 standard weights, normalised within each age range. Kitagawa decomposition described the contributions of age composition and age-specific rates to changes in crude mortality. Sensitivities examined IBGE 2024 denominators with the same fixed weights, World Health Organization (WHO) weights, count models, selection rules and pandemic-period restrictions.
+Methods. This ecological study reproduced the analysis and revised selection using calendar age, COVID exclusions including U071, and retention of two 2018 records without confirmed shared identity. The primary analysis used Brazilian Institute of Geography and Statistics (IBGE) 2018 denominators and Brazil 2014 standard weights, normalised within each age range. Kitagawa decomposition described the contributions of age composition and age-specific rates to changes in crude mortality. Sensitivities examined IBGE 2024, World Health Organization (WHO) weights, count models, selection rules and pandemic-period restrictions.
 
 Results. {{ABSTRACT_RESULTS}}
 
@@ -58,7 +58,7 @@ ASR(t,D) = Σ[a∈D] w(a,D) × 100,000 × deaths(a,t) / population(a,t).
 
 w(a,D) = population(a,2014) / Σ[j∈D] population(j,2014), so Σ[a∈D] w(a,D) = 1.
 
-Weights were fixed across years and normalised separately within each age domain, including 5–34 and 7–34. The Brazil 2014 standard population was the 2014 single-year population of the IBGE 2018 revision and was held fixed under both denominator revisions, so standardised rates under the two revisions differ only through the age-specific rates. Deaths and population at ≥90 shared one open interval. World Health Organization (WHO) standardisation used five-year bands [8], combining the 90–94, 95–99 and ≥100 weights for 90+. We allocated three fifths of the WHO 5–9 weight to 7–9 before normalisation, assuming a uniform distribution within that band. Missing death-count cells were assigned zero; population cells had to be complete and positive. We checked that Brazil-2014-standardised and aligned crude rates were equal in 2014 under IBGE 2018; under IBGE 2024 they differ because the weights come from the 2018 revision.
+Weights were fixed across years and normalised separately within each age domain, including 5–34 and 7–34. In the original comparison, each denominator revision supplied its own Brazil 2014 standard population; we also compared both revisions at ages ≥7 with single-year weights fixed at the Brazil 2014 population from the IBGE 2018 revision. Deaths and population at ≥90 shared one open interval. World Health Organization (WHO) standardisation used five-year bands [8], combining the 90–94, 95–99 and ≥100 weights for 90+. We allocated three fifths of the WHO 5–9 weight to 7–9 before normalisation, assuming a uniform distribution within that band. Missing death-count cells were assigned zero; population cells had to be complete and positive. We checked that Brazil-2014-standardised and aligned crude rates were equal in 2014.
 
 ### Trends, count models and sensitivity scenarios
 
@@ -68,7 +68,7 @@ Count models used log-link Poisson, quasi-Poisson and negative binomial families
 
 Quasi-Poisson scales Poisson coefficient variance by estimated dispersion. Negative binomial estimates the quadratic variance function μ + μ²/θ and can change coefficients as well as uncertainty. For every specification, we recorded Pearson dispersion, θ, mean-model convergence, iterations, errors and warnings. Large θ estimates with iteration warnings were interpreted as approaching the Poisson limit; these warnings prevent a claim of successful θ convergence or exact equivalence to Poisson.
 
-Each sensitivity changed one condition from the corrected primary analysis. We examined elapsed-days age, the original COVID rule, retention of all COVID mentions, the historical deduplication key, exclusion of 2020 and restriction to 2014–2019. The last two focused on 5–34 and 7–34 and retained actual calendar years as covariates. Leave-one-year-out slopes, omitting each of the eight years in turn, were estimated for the Brazil-2014-standardised rates at ≥7 and 5–34 with IBGE 2018 denominators. Excluding 2020 left seven observations and 5 trend residual degrees of freedom; restriction to 2014–2019 left six and 4. We evaluated both denominator revisions and both standards and reported every model regardless of statistical significance.
+Each sensitivity changed one condition from the corrected primary analysis. We examined elapsed-days age, the original COVID rule, retention of all COVID mentions, the historical deduplication key, exclusion of 2020 and restriction to 2014–2019. The last two focused on 5–34 and 7–34 and retained actual calendar years as covariates. For a harmonised comparison at ages ≥7, we aggregated deaths and population to the nine count-model bands, directly standardised band-specific rates with fixed Brazil 2014 weights from the IBGE 2018 revision, fitted OLS to the log of the eight annual standardised rates and transformed the slope and its t interval to annual percentage change. Leave-one-year-out slopes, omitting each of the eight years in turn, were estimated for the Brazil-2014-standardised rates at ≥7 and 5–34 with IBGE 2018 denominators. Excluding 2020 left seven observations and 5 trend residual degrees of freedom; restriction to 2014–2019 left six and 4. We evaluated both denominator revisions and both standards and reported every model regardless of statistical significance.
 
 ### Kitagawa accounting decomposition
 
@@ -107,6 +107,8 @@ The historical pipeline reproduced 19,105 underlying-cause candidates, 56 COVID 
 Table 1 summarises the rate estimates. Figure 1 compares changes from 2014.
 
 {{COUNT_RESULTS}}
+
+{{HARMONISED_RESULTS}}
 
 ### Composition of the crude-rate change at ≥7
 
