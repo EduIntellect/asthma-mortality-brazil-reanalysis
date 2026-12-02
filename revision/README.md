@@ -121,3 +121,8 @@ Decision of the corresponding author: the Brazil 2014 standard is the 2014 singl
 ## Leave-one-year-out (2 December 2026)
 
 `scripts/leave_one_year_out.py` writes `results/leave_one_year_out/ibge2018/leave_one_year_out.csv`: slope and 95% t interval of the Brazil-2014 ASR (ages ≥7 and 5–34, corrected, IBGE 2018) when each year 2014–2021 is excluded, at full precision and rounded to four decimals. It first reproduces the stored all-year and `without_2020` rows (difference < 1e-9). Reference values are the calculated ones. Against the values in the co-author's table, two ≥7 upper limits differ in the fourth decimal: excluding 2019, +0.0259 (0.025869; communicated +0.0258 or +0.0260); excluding 2020, +0.0118 (0.011850; communicated +0.0119). The other 46 figures agree after rounding. Persistence after 2021 was not evaluated. Supplementary Table S9 and the Results sentence report it; the limitations state that persistence after 2021 was not evaluated.
+
+
+## Consolidated annual table with fixed weights (2 December 2026)
+
+`a13e64c` (consolidated annual table, 26 November) was merged into the working branch. Its generator `scripts/build_consolidated_annual_table.py` was rerun unchanged except for the header sentence, after the fixed-weight regeneration. Only the 16 `ibge2024_asr_brazil2014_per_100k` cells (ages ≥7 and 5–34, eight years) and the recorded hash of `corrected/ibge2024/rates_by_year.csv` changed; every IBGE 2018 column, all deaths, populations and crude rates, and the older-band rows are identical. The 2014 and 2021 ≥7 ASR (1.13328 and 1.11734) match `corrected/ibge2024/rate_trends.csv`.
