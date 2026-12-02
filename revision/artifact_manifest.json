@@ -539,13 +539,13 @@
     },
     {
       "path": "revision/deliverables/Supplement.docx",
-      "bytes": 217588,
-      "sha256": "ff8367783c51f4d4c71e1056ffb8f48753d723dd30b3e1cd2e3736ae5045bea4"
+      "bytes": 218834,
+      "sha256": "b8dc4989ac6d37dd67862cd08b2aa4e5508235c20b42e4f5d8e9db16e038b6e9"
     },
     {
       "path": "revision/deliverables/Supplement.pdf",
-      "bytes": 941385,
-      "sha256": "b2c94c308307712d7e935ecbc8c1b0839cbda2a134bc38333555505adcc9e1c6"
+      "bytes": 911862,
+      "sha256": "c694d5c7316e3ea0729dffef5432f2d75006a3ace1b164862262dd3edfec309f"
     },
     {
       "path": "revision/deliverables/figures/Figure1.pdf",
