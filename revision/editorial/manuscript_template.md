@@ -10,7 +10,7 @@ Correspondence. Francisco Federico García Crespi, fedeg@umh.es. Author details 
 
 Objective. To assess whether rising crude asthma mortality in Brazil during 2014–2021 persists after standardisation at ages ≥7, and examine mortality within ages 5–34.
 
-Methods. This ecological study reproduced the analysis and revised selection using calendar age, COVID exclusions including U071, and retention of two 2018 records without confirmed shared identity. The primary analysis used Brazilian Institute of Geography and Statistics (IBGE) 2018 denominators and Brazil 2014 standard weights, normalised within each age range. Kitagawa decomposition described the contributions of age composition and age-specific rates to changes in crude mortality. Sensitivities examined IBGE 2024, World Health Organization (WHO) weights, count models, selection rules and pandemic-period restrictions.
+Methods. This ecological study reproduced the analysis and revised selection using calendar age, COVID exclusions including U071, and retention of two 2018 records without confirmed shared identity. The primary analysis used Brazilian Institute of Geography and Statistics (IBGE) 2018 denominators and Brazil 2014 standard weights, normalised within each age range. Kitagawa decomposition described the contributions of age composition and age-specific rates to changes in crude mortality. Sensitivities examined IBGE 2024 denominators with the same fixed weights, World Health Organization (WHO) weights, count models, selection rules and pandemic-period restrictions.
 
 Results. {{ABSTRACT_RESULTS}}
 
@@ -58,7 +58,7 @@ ASR(t,D) = Σ[a∈D] w(a,D) × 100,000 × deaths(a,t) / population(a,t).
 
 w(a,D) = population(a,2014) / Σ[j∈D] population(j,2014), so Σ[a∈D] w(a,D) = 1.
 
-Weights were fixed across years and normalised separately within each age domain, including 5–34 and 7–34. Each denominator revision supplied its own Brazil 2014 standard population. Deaths and population at ≥90 shared one open interval. World Health Organization (WHO) standardisation used five-year bands [8], combining the 90–94, 95–99 and ≥100 weights for 90+. We allocated three fifths of the WHO 5–9 weight to 7–9 before normalisation, assuming a uniform distribution within that band. Missing death-count cells were assigned zero; population cells had to be complete and positive. We checked that Brazil-2014-standardised and aligned crude rates were equal in 2014.
+Weights were fixed across years and normalised separately within each age domain, including 5–34 and 7–34. The Brazil 2014 standard population was the 2014 single-year population of the IBGE 2018 revision and was held fixed under both denominator revisions, so standardised rates under the two revisions differ only through the age-specific rates. Deaths and population at ≥90 shared one open interval. World Health Organization (WHO) standardisation used five-year bands [8], combining the 90–94, 95–99 and ≥100 weights for 90+. We allocated three fifths of the WHO 5–9 weight to 7–9 before normalisation, assuming a uniform distribution within that band. Missing death-count cells were assigned zero; population cells had to be complete and positive. We checked that Brazil-2014-standardised and aligned crude rates were equal in 2014 under IBGE 2018; under IBGE 2024 they differ because the weights come from the 2018 revision.
 
 ### Trends, count models and sensitivity scenarios
 
