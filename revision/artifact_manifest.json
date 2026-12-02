@@ -409,13 +409,13 @@
     },
     {
       "path": "revision/deliverables/Manuscript_CLEAN.docx",
-      "bytes": 356344,
-      "sha256": "00ef9d7f15b535366b3e5dba561598cc0de96cc432f00fec28c271c351d73ed0"
+      "bytes": 356827,
+      "sha256": "e9af227dbe971309452e7fe9915c6cf5503a984d7b9e948b2843f92ad3ff5b12"
     },
     {
       "path": "revision/deliverables/Manuscript_CLEAN.pdf",
-      "bytes": 466715,
-      "sha256": "9c3e66b3514ccadd22366c587dcaf383436c39b5ea0359d512c7f002672807c9"
+      "bytes": 420298,
+      "sha256": "878160d35329a74bda2a2c9bb040dfca83c647575dfdfaf1967a7f6fc79d4d90"
     },
     {
       "path": "revision/deliverables/Manuscript_MARKED_COMPARISON.docx",
