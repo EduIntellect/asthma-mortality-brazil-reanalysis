@@ -116,3 +116,8 @@ Decision of the corresponding author: the Brazil 2014 standard is the 2014 singl
 - `editorial/manuscript_template.md`, `scripts/build_editorial.py` and the regenerated `editorial/manuscript.md` and `editorial/supplement.md` state the weights rule. The generator reproduced the previous Markdown byte for byte before the change (`--text-only`).
 - Stale and not regenerated: `deliverables/` (Word, PDF, figures), `deliverables/RRCP/` and `deliverables/JPH/` (historical), `artifact_manifest.json`, `editorial/comparison.*`, `qa/` logs and checks, `evidence/word_pdf_*.json`. `qa/` checks that read IBGE 2024 Brazil-ASR values will no longer match until re-run. Figures 1, 2 and S1 do not use IBGE 2024 Brazil-ASR rows.
 - IBGE 2024 national result changed: Brazil ASR ≥7 slope 0.00393 (95% CI −0.01762 to 0.02547) → 0.00418 (−0.01748 to 0.02583), 2014–2021 change −1.53% → −1.41%.
+
+
+## Leave-one-year-out (2 December 2026)
+
+`scripts/leave_one_year_out.py` writes `results/leave_one_year_out/ibge2018/leave_one_year_out.csv`: slope and 95% t interval of the Brazil-2014 ASR (ages ≥7 and 5–34, corrected, IBGE 2018) when each year 2014–2021 is excluded, at full precision and rounded to four decimals. It first reproduces the stored all-year and `without_2020` rows (difference < 1e-9). Reference values are the calculated ones. Against the values in the co-author's table, two ≥7 upper limits differ in the fourth decimal: excluding 2019, +0.0259 (0.025869; communicated +0.0258 or +0.0260); excluding 2020, +0.0118 (0.011850; communicated +0.0119). The other 46 figures agree after rounding. Persistence after 2021 was not evaluated. The manuscript and supplement do not yet report this analysis.
