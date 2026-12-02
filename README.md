@@ -12,6 +12,8 @@ obtained from the public source by the downloader.
 - `revision/results/historical/` contains the historical reproduction outputs.
 - Other directories under `revision/results/` contain the sensitivity analyses.
 - `revision/results/consolidated_annual_table.csv` contains the annual table for both IBGE revisions.
+- `revision/results/harmonised_trend_comparison/` contains the national trend comparison at ages ≥7 with one fixed standard for both IBGE revisions (Supplementary Table S9).
+- `revision/results/leave_one_year_out/ibge2018/` contains the slopes omitting each year in turn (Supplementary Table S10).
 
 ## Reproduce from public inputs
 
@@ -27,3 +29,12 @@ python3 revision/scripts/execute.py --data-dir ./public-inputs --output-dir ./ru
 The downloader checks the expected SHA-256 of each public input. The workflow
 creates individual-level working files locally during reproduction. Use a new
 output directory for each run.
+
+## Regenerate the two supplementary comparisons
+
+These scripts read only the archived CSV files and need Python 3 with numpy and pandas. Each reproduces the stored trends before it writes its table, and stops if they differ.
+
+```sh
+python3 revision/scripts/harmonised_trend_comparison.py
+python3 revision/scripts/leave_one_year_out.py
+```
