@@ -140,7 +140,7 @@ The ecological design, short annual series, post hoc sensitivity analyses, unadj
 
 Negative binomial θ iteration warnings near the Poisson limit constrain confidence in dispersion estimation. We retained every model and its warnings to make these limitations visible. Statistical intervals quantify model uncertainty; they do not capture uncertainty in record selection, certification or population reconstruction.
 
-These findings support reporting aligned crude, age-standardised and age-specific mortality together. Age composition accounted for much of the crude increase among people aged ≥7. The increase within 5–34 over 2014–2021 merits attention, with interpretation bounded by prepandemic uncertainty and sensitivity to model assumptions.
+These findings support reporting aligned crude, age-standardised and age-specific mortality together. Between 2014 and 2021, age composition exceeded the net increase in the crude rate among people aged ≥7, partly offset by declining age-specific rates. The increase within 5–34 over 2014–2021 merits attention, with interpretation bounded by prepandemic uncertainty and sensitivity to model assumptions.
 
 ## Acknowledgements
 
