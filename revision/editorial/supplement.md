@@ -442,6 +442,32 @@ Each scenario changes only the indicated condition from corrected selection. Cal
 
 Each scenario changes only the indicated condition from corrected selection. Calendar-boundary changes are recorded individually in record_selection_and_age_transitions.csv; COVID overlaps in covid_overlap_patterns.csv.
 
+## Table S9. National trend sensitivity to population revision and model
+
+| Trend specification | Unit | IBGE 2018, estimate (95% CI) | IBGE 2024, estimate (95% CI) |
+| --- | --- | --- | --- |
+| Direct ASR, single-year ages | deaths per 100,000 per year | +0.0002 (-0.0214 to +0.0217) | +0.0042 (-0.0175 to +0.0258) |
+| Log of direct ASR, nine age bands | % per year | +0.12 (-1.75 to +2.03) | +0.40 (-1.43 to +2.25) |
+| Age-adjusted negative binomial, nine age bands | % per year | +0.93 (-0.20 to +2.06) | +1.14 (+0.03 to +2.26) |
+
+All estimates cover ages ≥7 in 2014–2021 under corrected selection. The two direct standardised-rate comparisons use the Brazil 2014 population of the IBGE 2018 revision as one fixed standard for both denominator series; for the second row the age-specific weights are summed within the nine count-model bands. Direct standardised rates are fitted by OLS with t intervals (6 residual df); the log-linear slope and interval are converted with 100·expm1. The negative binomial row repeats Table S4. Tables S5 to S8 keep, for each revision, its own Brazil 2014 standard.
+
+## Table S10. Influence of individual years on age-standardised trends
+
+| Analysis | Ages ≥7, slope (95% CI) | Ages 5–34, slope (95% CI) |
+| --- | --- | --- |
+| All eight years | +0.0002 (-0.0214 to +0.0217) | +0.0075 (+0.0018 to +0.0132) |
+| Omit 2014 | -0.0027 (-0.0325 to +0.0272) | +0.0085 (+0.0006 to +0.0163) |
+| Omit 2015 | +0.0003 (-0.0269 to +0.0275) | +0.0080 (+0.0010 to +0.0151) |
+| Omit 2016 | -0.0003 (-0.0258 to +0.0252) | +0.0073 (+0.0006 to +0.0140) |
+| Omit 2017 | +0.0011 (-0.0205 to +0.0226) | +0.0072 (+0.0024 to +0.0120) |
+| Omit 2018 | +0.0009 (-0.0218 to +0.0236) | +0.0075 (+0.0010 to +0.0141) |
+| Omit 2019 | +0.0003 (-0.0253 to +0.0259) | +0.0071 (+0.0006 to +0.0136) |
+| Omit 2020 | -0.0069 (-0.0257 to +0.0118) | +0.0058 (+0.0004 to +0.0112) |
+| Omit 2021 | +0.0097 (-0.0141 to +0.0334) | +0.0094 (+0.0023 to +0.0165) |
+
+Slopes are deaths per 100,000 population per year. We used corrected selection, IBGE 2018 denominators and Brazil 2014 weights normalised within each group. Regressions use actual calendar years, with seven observations (5 residual df) after omitting one year. The 2014–2021 period was kept; persistence after 2021 was not evaluated. Table S7 reports the separate 2014–2019 restriction for ages 5–34 and 7–34.
+
 ## Supplementary Figure S1
 
 ![Figure S1. Annual crude rates for ages 5–34 and 7–34, within-5–34 Brazil-2014-standardised rates, and 5–34 death counts; corrected selection and IBGE 2018.](figures/FigureS1.png)

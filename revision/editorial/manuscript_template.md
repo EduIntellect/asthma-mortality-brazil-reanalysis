@@ -58,7 +58,7 @@ ASR(t,D) = Σ[a∈D] w(a,D) × 100,000 × deaths(a,t) / population(a,t).
 
 w(a,D) = population(a,2014) / Σ[j∈D] population(j,2014), so Σ[a∈D] w(a,D) = 1.
 
-Weights were fixed across years and normalised separately within each age domain, including 5–34 and 7–34. Each denominator revision supplied its own Brazil 2014 standard population. Deaths and population at ≥90 shared one open interval. World Health Organization (WHO) standardisation used five-year bands [8], combining the 90–94, 95–99 and ≥100 weights for 90+. We allocated three fifths of the WHO 5–9 weight to 7–9 before normalisation, assuming a uniform distribution within that band. Missing death-count cells were assigned zero; population cells had to be complete and positive. We checked that Brazil-2014-standardised and aligned crude rates were equal in 2014.
+Weights were fixed across years and normalised separately within each age domain, including 5–34 and 7–34. In the original comparison, each denominator revision supplied its own Brazil 2014 standard population; we also compared both revisions at ages ≥7 with single-year weights fixed at the Brazil 2014 population from the IBGE 2018 revision. Deaths and population at ≥90 shared one open interval. World Health Organization (WHO) standardisation used five-year bands [8], combining the 90–94, 95–99 and ≥100 weights for 90+. We allocated three fifths of the WHO 5–9 weight to 7–9 before normalisation, assuming a uniform distribution within that band. Missing death-count cells were assigned zero; population cells had to be complete and positive. We checked that Brazil-2014-standardised and aligned crude rates were equal in 2014.
 
 ### Trends, count models and sensitivity scenarios
 
@@ -68,7 +68,7 @@ Count models used log-link Poisson, quasi-Poisson and negative binomial families
 
 Quasi-Poisson scales Poisson coefficient variance by estimated dispersion. Negative binomial estimates the quadratic variance function μ + μ²/θ and can change coefficients as well as uncertainty. For every specification, we recorded Pearson dispersion, θ, mean-model convergence, iterations, errors and warnings. Large θ estimates with iteration warnings were interpreted as approaching the Poisson limit; these warnings prevent a claim of successful θ convergence or exact equivalence to Poisson.
 
-Each sensitivity changed one condition from the corrected primary analysis. We examined elapsed-days age, the original COVID rule, retention of all COVID mentions, the historical deduplication key, exclusion of 2020 and restriction to 2014–2019. The last two focused on 5–34 and 7–34 and retained actual calendar years as covariates. Excluding 2020 left seven observations and 5 trend residual degrees of freedom; restriction to 2014–2019 left six and 4. We evaluated both denominator revisions and both standards and reported every model regardless of statistical significance.
+Each sensitivity changed one condition from the corrected primary analysis. We examined elapsed-days age, the original COVID rule, retention of all COVID mentions, the historical deduplication key, exclusion of 2020 and restriction to 2014–2019. The last two focused on 5–34 and 7–34 and retained actual calendar years as covariates. For a harmonised comparison at ages ≥7, we aggregated deaths and population to the nine count-model bands, directly standardised band-specific rates with fixed Brazil 2014 weights from the IBGE 2018 revision, fitted OLS to the log of the eight annual standardised rates and transformed the slope and its t interval to annual percentage change. Leave-one-year-out slopes, omitting each of the eight years in turn, were estimated for the Brazil-2014-standardised rates at ≥7 and 5–34 with IBGE 2018 denominators. Excluding 2020 left seven observations and 5 trend residual degrees of freedom; restriction to 2014–2019 left six and 4. We evaluated both denominator revisions and both standards and reported every model regardless of statistical significance.
 
 ### Kitagawa accounting decomposition
 
@@ -108,6 +108,8 @@ Table 1 summarises the rate estimates. Figure 1 compares changes from 2014.
 
 {{COUNT_RESULTS}}
 
+{{HARMONISED_RESULTS}}
+
 ### Composition of the crude-rate change at ≥7
 
 {{KITAGAWA_RESULTS}}
@@ -119,6 +121,8 @@ Figure 2 compares the decomposition under both population revisions.
 {{YOUNG_RESULTS}}
 
 {{PANDEMIC_RESULTS}}
+
+{{LOYO_RESULTS}}
 
 {{COVID_RESULTS}}
 
@@ -134,11 +138,11 @@ Extension of the finding across periods depends on the analysis. The primary Bra
 
 Interpretation also depends on which records enter each analysis. The selection audit shows why equal ≥7 totals need not represent the same records. Retaining one ambiguous 2018 record and excluding one additional U071 record in 2021 cancel in the total. Calendar age also changed single-year bins without changing membership in the five age domains, affecting the age distribution used in standardisation and count models. Separate sensitivities identify the effect of each alternative selection rule.
 
-The ecological design, short annual series, post hoc sensitivity analyses, unadjusted multiple comparisons and possible changes in death certification limit interpretation. Public fields cannot establish whether the 2018 pair represents one death. Historical execution hashes for SIM 2014–2019 and the population workbook used in the original study remain unavailable. Exact reproduction of recorded counts and aggregates therefore cannot establish historical file identity.
+The ecological design, short annual series, post hoc sensitivity analyses, unadjusted multiple comparisons and possible changes in death certification limit interpretation. Public fields cannot establish whether the 2018 pair represents one death. Historical execution hashes for SIM 2014–2019 and the population workbook used in the original study remain unavailable. Exact reproduction of recorded counts and aggregates therefore cannot establish historical file identity. The analysis was restricted to 2014–2021, and whether the patterns persisted after 2021 was not evaluated.
 
 Negative binomial θ iteration warnings near the Poisson limit constrain confidence in dispersion estimation. We retained every model and its warnings to make these limitations visible. Statistical intervals quantify model uncertainty; they do not capture uncertainty in record selection, certification or population reconstruction.
 
-These findings support reporting aligned crude, age-standardised and age-specific mortality together. Age composition accounted for much of the crude increase among people aged ≥7. The increase within 5–34 over 2014–2021 merits attention, with interpretation bounded by prepandemic uncertainty and sensitivity to model assumptions.
+These findings support reporting aligned crude, age-standardised and age-specific mortality together. Between 2014 and 2021, age composition exceeded the net increase in the crude rate among people aged ≥7, partly offset by declining age-specific rates. The increase within 5–34 over 2014–2021 merits attention, with interpretation bounded by prepandemic uncertainty and sensitivity to model assumptions.
 
 ## Acknowledgements
 

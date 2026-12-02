@@ -1,0 +1,7 @@
+ibge_revision,specification,unit,estimate,ci_low,ci_high,weights
+2018,"Direct ASR, single-year ages","deaths per 100,000 per year",0.000157571514174545,-0.0213858608580623,0.0217010038864114,"Brazil 2014, IBGE 2018 revision, fixed"
+2018,"Log of direct ASR, nine age bands",% per year,0.123228506154064,-1.74580236860127,2.0278128381153,"Brazil 2014, IBGE 2018 revision, fixed"
+2018,"Age-adjusted negative binomial, nine age bands",% per year,0.92551203067497,-0.196874238152606,2.06052065904125,"not applicable (band offset model, stored)"
+2024,"Direct ASR, single-year ages","deaths per 100,000 per year",0.00417686519793384,-0.0174767809415605,0.0258305113374282,"Brazil 2014, IBGE 2018 revision, fixed"
+2024,"Log of direct ASR, nine age bands",% per year,0.397459725325913,-1.42609138318998,2.25474530467725,"Brazil 2014, IBGE 2018 revision, fixed"
+2024,"Age-adjusted negative binomial, nine age bands",% per year,1.13712918066334,0.0309549203342181,2.25553586939615,"not applicable (band offset model, stored)"

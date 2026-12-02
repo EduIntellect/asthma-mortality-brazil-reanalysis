@@ -366,6 +366,138 @@
     "value": 0.0131237855132165
   },
   {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "direct_asr_ibge2018",
+    "field": "estimate",
+    "value": 0.0001575715141745
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "direct_asr_ibge2018",
+    "field": "ci_low",
+    "value": -0.0213858608580623
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "direct_asr_ibge2018",
+    "field": "ci_high",
+    "value": 0.0217010038864114
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "direct_asr_ibge2024",
+    "field": "estimate",
+    "value": 0.0041768651979338
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "direct_asr_ibge2024",
+    "field": "ci_low",
+    "value": -0.0174767809415605
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "direct_asr_ibge2024",
+    "field": "ci_high",
+    "value": 0.0258305113374282
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "log_asr_nine_bands_ibge2018",
+    "field": "estimate",
+    "value": 0.123228506154064
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "log_asr_nine_bands_ibge2018",
+    "field": "ci_low",
+    "value": -1.74580236860127
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "log_asr_nine_bands_ibge2018",
+    "field": "ci_high",
+    "value": 2.0278128381153
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "log_asr_nine_bands_ibge2024",
+    "field": "estimate",
+    "value": 0.397459725325913
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "log_asr_nine_bands_ibge2024",
+    "field": "ci_low",
+    "value": -1.42609138318998
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "log_asr_nine_bands_ibge2024",
+    "field": "ci_high",
+    "value": 2.25474530467725
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "negbin_nine_bands_ibge2018",
+    "field": "estimate",
+    "value": 0.92551203067497
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "negbin_nine_bands_ibge2018",
+    "field": "ci_low",
+    "value": -0.196874238152606
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "negbin_nine_bands_ibge2018",
+    "field": "ci_high",
+    "value": 2.06052065904125
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "negbin_nine_bands_ibge2024",
+    "field": "estimate",
+    "value": 1.13712918066334
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "negbin_nine_bands_ibge2024",
+    "field": "ci_low",
+    "value": 0.0309549203342181
+  },
+  {
+    "source": "revision/results/harmonised_trend_comparison/harmonised_trend_comparison.csv",
+    "series": "negbin_nine_bands_ibge2024",
+    "field": "ci_high",
+    "value": 2.25553586939615
+  },
+  {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_ge7",
+    "field": "slope_excluding_2020",
+    "value": -0.0069136130473813
+  },
+  {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_ge7",
+    "field": "slope_excluding_2021",
+    "value": 0.0096536312486789
+  },
+  {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_age_5_34",
+    "field": "slope_excluding_2020",
+    "value": 0.0058093679463708
+  },
+  {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_age_5_34",
+    "field": "slope_excluding_2021",
+    "value": 0.0094023318383705
+  },
+  {
     "source": "revision/results/without_2020/ibge2018/rate_trends.csv",
     "series": "brazil2014_age_5_34",
     "field": "slope",
