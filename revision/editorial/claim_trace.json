@@ -366,6 +366,30 @@
     "value": 0.0131237855132165
   },
   {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_ge7",
+    "field": "slope_excluding_2020",
+    "value": -0.0069136130473813
+  },
+  {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_ge7",
+    "field": "slope_excluding_2021",
+    "value": 0.0096536312486789
+  },
+  {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_age_5_34",
+    "field": "slope_excluding_2020",
+    "value": 0.0058093679463708
+  },
+  {
+    "source": "revision/results/leave_one_year_out/ibge2018/leave_one_year_out.csv",
+    "series": "brazil2014_age_5_34",
+    "field": "slope_excluding_2021",
+    "value": 0.0094023318383705
+  },
+  {
     "source": "revision/results/without_2020/ibge2018/rate_trends.csv",
     "series": "brazil2014_age_5_34",
     "field": "slope",

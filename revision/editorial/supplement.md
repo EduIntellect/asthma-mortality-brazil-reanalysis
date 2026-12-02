@@ -442,6 +442,21 @@ Each scenario changes only the indicated condition from corrected selection. Cal
 
 Each scenario changes only the indicated condition from corrected selection. Calendar-boundary changes are recorded individually in record_selection_and_age_transitions.csv; COVID overlaps in covid_overlap_patterns.csv.
 
+## Table S9. Leave-one-year-out slopes, Brazil 2014 ASR, IBGE 2018
+
+| Year excluded | Slope ≥7 (95% CI) | Slope 5–34 (95% CI) |
+| --- | --- | --- |
+| 2014 | -0.00267 (-0.03251, 0.02717) | 0.00846 (0.00065, 0.01627) |
+| 2015 | 0.00030 (-0.02691, 0.02751) | 0.00804 (0.00099, 0.01509) |
+| 2016 | -0.00031 (-0.02580, 0.02519) | 0.00729 (0.00060, 0.01398) |
+| 2017 | 0.00105 (-0.02045, 0.02256) | 0.00719 (0.00236, 0.01202) |
+| 2018 | 0.00089 (-0.02179, 0.02357) | 0.00754 (0.00096, 0.01411) |
+| 2019 | 0.00029 (-0.02529, 0.02587) | 0.00709 (0.00061, 0.01356) |
+| 2020 | -0.00691 (-0.02568, 0.01185) | 0.00581 (0.00040, 0.01122) |
+| 2021 | 0.00965 (-0.01411, 0.03341) | 0.00940 (0.00230, 0.01650) |
+
+Each row omits one calendar year and fits the remaining seven annual observations (5 residual df) with the corrected selection, IBGE 2018 denominators and fixed Brazil 2014 weights normalised within each domain. Slopes are per 100,000 per year with t-based 95% intervals. The 2014–2021 period was kept; persistence after 2021 was not evaluated.
+
 ## Supplementary Figure S1
 
 ![Figure S1. Annual crude rates for ages 5–34 and 7–34, within-5–34 Brazil-2014-standardised rates, and 5–34 death counts; corrected selection and IBGE 2018.](figures/FigureS1.png)
