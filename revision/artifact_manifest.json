@@ -419,13 +419,13 @@
     },
     {
       "path": "revision/deliverables/Manuscript_MARKED_COMPARISON.docx",
-      "bytes": 64569,
-      "sha256": "3a11b5b13cff0b28f7683a14774226b7e4245f35d564da478a2571719d6c1707"
+      "bytes": 65883,
+      "sha256": "8cfdb094783ea790e6c530c76ac91a11fc5b192e9c11e0fd02534dce5859c13d"
     },
     {
       "path": "revision/deliverables/Manuscript_MARKED_COMPARISON.pdf",
-      "bytes": 255844,
-      "sha256": "d32a539709a0a35d19268a21ed668cb450102aee5127196b5928c72c7af107c9"
+      "bytes": 247564,
+      "sha256": "9640453514dc412b96955b1cdf898ea3300b2aa6e7b8d10f63a28bfb2c9a1d13"
     },
     {
       "path": "revision/deliverables/RRCP/Cover_letter.docx",
@@ -609,13 +609,13 @@
     },
     {
       "path": "revision/editorial/comparison.patch",
-      "bytes": 87661,
-      "sha256": "56d60a4fb292f72bc3455c6b28360d2c9e7d2ca0be56dcf0ac5b0f630caa413d"
+      "bytes": 91795,
+      "sha256": "5b3a8aac3295625c565179afe003ba2fd780df3461d55c89e6aaf8c02e38ae7f"
     },
     {
       "path": "revision/editorial/comparison_blocks.json",
       "bytes": 1241,
-      "sha256": "754647ef3414d6d7e91797444f240f155b1f1f24f09935c14e4d0ccd7719c34b"
+      "sha256": "40aa1bbca50b362baaf4e378f437a6151a4a68dc6f7ba4f9a2e6faa50392bea1"
     },
     {
       "path": "revision/editorial/duplicate_pair_audit.md",
